@@ -1,3 +1,4 @@
+# 12.12 重新注册定时任务（schedule 再次静默失效后）
 name: 刷步数
 # 10.22 修复定时任务失效：重新注册 schedule
 # 说明：workflow 文件在默认分支发生实质变更时，GitHub 会重新解析并注册 cron。
